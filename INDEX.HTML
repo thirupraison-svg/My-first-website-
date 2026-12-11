@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+  
+<style>
+    body {
+        background-color: lightblue;
+        text-align: center;
+        font-family: Arial;
+    }
+
+    h1 {
+        color: blue;
+    }
+
+    p {
+        color: black;
+        font-size: 18px;
+    }
+
+    button {
+        background-color: blue;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <h1>Welcome to My Website!</h1>
+
+    <p>Hi! My name is Thiru.</p>
+
+    <h2>About Me</h2>
+
+    <p>I am learning HTML.</p>
+
+  <button onclick="showMessage()">Click Me</button>
+
+<p id="message"></p>
+  
+<script>
+    function showMessage() {
+        document.getElementById("message").innerHTML =
+        "Hello Thiru! Welcome to JavaScript!";
+    }
+</script>
+
+
+</body>
+</html>
